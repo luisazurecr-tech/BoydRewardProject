@@ -16,7 +16,6 @@ namespace BoydRewardAutomation.pages
 
         public async Task ClickElementByTextType(string enSelector, int index = 0, string matchType = "exact")
         {
-            // Literal conversion to XPath logic as requested
             string baseXPath = matchType == "contains" 
                 ? $"//*[contains(text(), '{enSelector}')]" 
                 : $"//*[text()='{enSelector}']";
@@ -24,6 +23,18 @@ namespace BoydRewardAutomation.pages
             var locator = _page.Locator(baseXPath).Nth(index);
             
             await locator.ClickAsync();
+        }
+
+        public async Task EnterTextIntoElement(string tagName, string tagValue, string inputText)
+        {
+            string baseXPath = $"//*[@{tagName}= '{tagValue}']";
+            await _page.Locator(baseXPath).FillAsync(inputText);
+        }
+
+        public async Task ClickOnElementByAttributeValue(string tagName, string tagValue)
+        {
+            string baseXPath = $"//*[@{tagName}='{tagValue}']";
+            await _page.Locator(baseXPath).ClickAsync();
         }
     }
 }

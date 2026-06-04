@@ -20,7 +20,7 @@ public class CommonSteps
         _commonPage = commonPage;
     }
 
-    [Then(@"the user should be redirected to page ""([^""]*)""")]
+    [Given(@"the user is redirected to page ""([^""]*)""")]
     public async Task ThenTheUserShouldBeRedirectedToPage(string pageName)
     {
         await Microsoft.Playwright.Assertions.Expect(_page).ToHaveURLAsync(new System.Text.RegularExpressions.Regex(pageName));
@@ -32,5 +32,17 @@ public class CommonSteps
         int resolvedIndex = !string.IsNullOrEmpty(index) ? int.Parse(index) - 1 : 0;
 
         await _commonPage.ClickElementByTextType(enSelector, resolvedIndex, "exact");
+    }
+
+    [Then(@"the user enter text ""([^""]*)"" in element with attribute ""([^""]*)"" equal to ""([^""]*)""")]
+    public async Task ThenTheUserEnterTextInElement(string inputText, string tagName, string tagValue)
+    {
+        await _commonPage.EnterTextIntoElement(tagName, tagValue, inputText);
+    }
+
+    [Then(@"the user clicks on element with attribute ""([^""]*)"" equal to ""([^""]*)""")]
+    public async Task ThenTheUserClicksOnElementWithAttribute(string tagName, string tagValue)
+    {
+        await _commonPage.ClickOnElementByAttributeValue(tagName, tagValue);
     }
 }

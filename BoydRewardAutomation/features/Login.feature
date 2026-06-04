@@ -1,7 +1,13 @@
 Feature: Login
 
 Scenario: Successful Login to Boyd Rewards
-    Then the user should be redirected to page "rewards.boydgaming.com"
-    Then the user clicks on text "Login"
-    Then the user enters valid credentials
-    
+    Given the user is redirected to page "www.amazon.com"
+    Then the user clicks on text "Hello, sign in"
+    Then the user enter text "<email>" in element with attribute "id" equal to "ap_email_login"
+    Then the user clicks on element with attribute "id" equal to "continue"
+    Then the user enter text "<password>" in element with attribute "id" equal to "ap_password"
+    Then the user clicks on element with attribute "id" equal to "signInSubmit"
+
+    Examples: 
+    | email                | password |
+    | testacount@gmail.com | 123456   |
