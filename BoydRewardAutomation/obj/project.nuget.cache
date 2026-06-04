@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/hvr6ABb/zo=",
+  "dgSpecHash": "0gJuLyBd7yk=",
   "success": true,
-  "projectFilePath": "C:\\BoydGamingProjects\\BoydRewardAutomation\\BoydRewardAutomation.csproj",
+  "projectFilePath": "C:\\BoydGamingProjects\\BoydRewardProject\\BoydRewardAutomation\\BoydRewardAutomation.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\luis\\.nuget\\packages\\bodi\\1.5.0\\bodi.1.5.0.nupkg.sha512",
     "C:\\Users\\luis\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512",

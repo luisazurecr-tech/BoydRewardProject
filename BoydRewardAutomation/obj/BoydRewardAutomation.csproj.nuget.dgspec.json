@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\BoydGamingProjects\\BoydRewardAutomation\\BoydRewardAutomation.csproj": {}
+    "C:\\BoydGamingProjects\\BoydRewardProject\\BoydRewardAutomation\\BoydRewardAutomation.csproj": {}
   },
   "projects": {
-    "C:\\BoydGamingProjects\\BoydRewardAutomation\\BoydRewardAutomation.csproj": {
+    "C:\\BoydGamingProjects\\BoydRewardProject\\BoydRewardAutomation\\BoydRewardAutomation.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\BoydGamingProjects\\BoydRewardAutomation\\BoydRewardAutomation.csproj",
+        "projectUniqueName": "C:\\BoydGamingProjects\\BoydRewardProject\\BoydRewardAutomation\\BoydRewardAutomation.csproj",
         "projectName": "BoydRewardAutomation",
-        "projectPath": "C:\\BoydGamingProjects\\BoydRewardAutomation\\BoydRewardAutomation.csproj",
+        "projectPath": "C:\\BoydGamingProjects\\BoydRewardProject\\BoydRewardAutomation\\BoydRewardAutomation.csproj",
         "packagesPath": "C:\\Users\\luis\\.nuget\\packages\\",
-        "outputPath": "C:\\BoydGamingProjects\\BoydRewardAutomation\\obj\\",
+        "outputPath": "C:\\BoydGamingProjects\\BoydRewardProject\\BoydRewardAutomation\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\luis\\AppData\\Roaming\\NuGet\\NuGet.Config",
