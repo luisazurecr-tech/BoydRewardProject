@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BoydRewardAutomation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad6c056b70e4ed6d97bcc15cf58361d4eee94abb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+caf6030fa67cdcbcd7d09eb2edc210ff0cfbf5ad")]
 [assembly: System.Reflection.AssemblyProductAttribute("BoydRewardAutomation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BoydRewardAutomation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
